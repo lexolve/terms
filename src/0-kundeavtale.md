@@ -85,6 +85,11 @@ fields:
       - { value: månedlig, label: Månedlig }
       - { value: kvartalsvis, label: Kvartalsvis }
       - { value: årlig, label: Årlig }
+  - name: betalingsfrist
+    label: Betalingsfrist
+    question: Hva er betalingsfristen? Ved månedlig fakturering er den 14 dager. Ved kvartalsvis og årlig fakturering gjelder 30 dager etter vilkårene, og feltet står tomt med mindre en annen frist er avtalt.
+    type: text
+    required: false
   - name: startdato
     label: Første avtaleperiode begynner
     question: Hvilken dato begynner den første avtaleperioden?
@@ -153,6 +158,9 @@ Før det setter Låvli opp {{oppsett}}.
 
 {{/if}}
 Faste beløp faktureres {{fakturering}} på forskudd, overforbruk {{fakturering}} etterskuddsvis.
+{{#if betalingsfrist}}
+Betalingsfristen er {{betalingsfrist}}.
+{{/if}}
 Prisene kan justeres etter [punkt 2 om avtale, pris og betaling](3-spesielle-vilkar-plattform.md#payment) i Spesielle vilkår for Låvli Plattform.
 
 ## 4 Avtaleperiode {#term}
