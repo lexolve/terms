@@ -27,7 +27,7 @@ Den som godtok vilkårene, er virksomhetens kontaktperson, til virksomheten meld
 
 Prisen står i tilbudet, bestillingen eller kundeavtalen.
 Alle priser er uten merverdiavgift.
-Ved betaling med faktura er betalingsfristen 30 dager.
+Ved betaling med faktura er betalingsfristen 30 dager, med mindre kundeavtalen sier noe annet.
 
 ## 4 Brukere og kontoer {#users}
 
@@ -96,7 +96,8 @@ Hva som skjer med opplysningene ved opphør, står i [punkt 13 om varighet, slet
 
 ## 13 Øvrige bestemmelser {#other}
 
-Låvli kan oppgi navnet til [virksomheten]{.term key=virksomhet} som referanse.
+Låvli kan bruke navnet og logoen til [virksomheten]{.term key=virksomhet} som referanse, med mindre kundeavtalen sier noe annet.
+Virksomheten kan også når som helst be Låvli om å slutte å bruke virksomheten som referanse.
 
 ## 14 Tvister {#disputes}
 
