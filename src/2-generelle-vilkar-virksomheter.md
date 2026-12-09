@@ -29,6 +29,10 @@ Prisen står i tilbudet, bestillingen eller kundeavtalen.
 Alle priser er uten merverdiavgift.
 Ved betaling med faktura er betalingsfristen 30 dager, med mindre kundeavtalen sier noe annet.
 
+Låvli kan endre prisene ved å varsle virksomhetens kontaktperson på e-post minst 30 dager før endringen, med mindre de spesielle vilkårene sier noe annet.
+Den nye prisen gjelder fra den første perioden som begynner etter at fristen er ute.
+Virksomheten kan avslutte abonnementet eller si opp avtalen før den nye prisen gjelder.
+
 ## 4 Brukere og kontoer {#users}
 
 [Virksomheten]{.term key=virksomhet} bestemmer hvem som får tilgang, og skal si fra når en bruker slutter.
