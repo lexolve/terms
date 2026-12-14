@@ -23,7 +23,7 @@ Virksomheten har en egen kontaktperson hos Låvli og får brukerstøtte på e-po
 Ved kritiske feil svarer Låvli så snart det er praktisk mulig, også utenfor kontortid.
 Planlagt vedlikehold varsles så langt det er mulig, og legges utenfor kontortid når det lar seg gjøre.
 
-Tjenesten leveres etter beste evne, men uten garantert oppetid.
+Tjenesten leveres etter beste evne.
 
 ## 2 Avtale, pris og betaling {#payment}
 
