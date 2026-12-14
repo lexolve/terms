@@ -82,6 +82,7 @@ Ansvarsbegrensningene i vilkårene gjelder ikke ved forsett eller grov uaktsomhe
 
 Ingen av partene er ansvarlig for forsinkelse eller mislighold som skyldes ekstraordinære forhold utenfor partens kontroll.
 Det gjelder også ekstraordinær svikt hos sentrale leverandører av KI-modeller eller datasentre.
+Det samme gjelder dataangrep som Låvli ikke kunne ha avverget med rimelige sikkerhetstiltak.
 
 ## 11 Endringer {#changes}
 

@@ -87,7 +87,7 @@ Låvli kan også sperre tilgangen hvis det er grunn til å mistenke ulovlig bruk
 
 ## 7 Tilgjengelighet og bruksgrenser {#availability}
 
-Tjenestene kan være utilgjengelige, for eksempel under vedlikehold eller ved feil.
+Låvli garanterer ikke oppetid, og tjenestene kan være utilgjengelige, for eksempel under vedlikehold eller ved feil.
 Låvli kan begrense bruken, for eksempel antall samtaler og hvor lange de kan være.
 Ved stor belastning kan Låvli midlertidig bruke enklere KI-modeller.
 
